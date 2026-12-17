@@ -1,3 +1,5 @@
+![IAB Tech Lab](https://drive.google.com/uc?id=1MStOYYaZDqrvuOwlmecX0iayL0Jt_eAN)
+
 ## Overview
 As streaming continues to grow, innovation around CTV ad formats does too. In 2024, the market wanted standards. Member demand drove Tech Lab to launch the Ad Format Hero initiative, which garnered hundreds of submissions from dozens of companies. Our Taskforce sorted, categorized and found the commonalities in the submissions to create a new portfolio of CTV ads that covered the majority of use cases. 
 

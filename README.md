@@ -1,3 +1,5 @@
+![IAB Tech Lab](https://drive.google.com/uc?id=1MStOYYaZDqrvuOwlmecX0iayL0Jt_eAN)
+
 # Ad Format Guidelines for Digital Video & CTV
 
 - [Video Ad Format Guidelines](VAFG_Digital_Video_CTV_v2.0.md)

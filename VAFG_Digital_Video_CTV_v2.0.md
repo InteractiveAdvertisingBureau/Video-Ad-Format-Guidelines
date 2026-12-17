@@ -1,3 +1,5 @@
+![IAB Tech Lab](https://drive.google.com/uc?id=1MStOYYaZDqrvuOwlmecX0iayL0Jt_eAN)
+
 # TABLE OF CONTENTS
 
 - [Executive Summary](#execsummary)

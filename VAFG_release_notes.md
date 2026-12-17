@@ -1,7 +1,10 @@
+![IAB Tech Lab](https://drive.google.com/uc?id=1MStOYYaZDqrvuOwlmecX0iayL0Jt_eAN)
+
 # Video Ad Format Guidelines release notes
 
 ## Unreleased · GitHub Cleanup draft
 
+- Added the IAB Tech Lab header image used in the VAST specifications to every Markdown file.
 - **2026-12-17** — Renamed the repository from `Ad-Format-Guidelines-for-Digital-Video-CTV` to `Video-Ad-Format-Guidelines` to align the repository name with the guidelines. Updated the local checkout name, Git remote, and documentation links. [Renamed GitHub repository](https://github.com/InteractiveAdvertisingBureau/Video-Ad-Format-Guidelines)
 - Renamed the guidelines, signaling implementation guide, and release notes to use the VAFG filename prefix. Updated links to the renamed files.
 - Replaced the inline bid and markup samples with eleven complete [OpenRTB exchanges](VAFG_CTV_Ad_Portfolio_Signaling_Implement_Guide.md#examples) and nine matching VAST documents. Fixed JSON and XML syntax, completed missing bid and VAST fields, and aligned example IDs, media types, dimensions, durations, and the applicable signaling values.
