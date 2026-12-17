@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST xmlns="http://www.iab.com/VAST" version="4.4">
+<Ad id="ISCENE-23918">
+<InLine>
+<AdSystem>ADSERVER</AdSystem>
+<Error><![CDATA[https://track.example.com/error?code=[ERRORCODE]&ad=in-scene-image]]></Error>
+<Impression id="Imp"><![CDATA[https://track.example.com/impression]]></Impression>
+<AdServingId>example-in-scene-image-001</AdServingId>
+<AdTitle><![CDATA[ISCENE-23918]]></AdTitle>
+<Creatives>
+<Creative id="1">
+<UniversalAdId idRegistry="your.registry">982765</UniversalAdId>
+<NonLinearAds>
+<TrackingEvents>
+<Tracking event="start"><![CDATA[https://track.example.com/start]]></Tracking>
+<Tracking event="firstQuartile"><![CDATA[https://track.example.com/first-quartile]]></Tracking>
+<Tracking event="midpoint"><![CDATA[https://track.example.com/midpoint]]></Tracking>
+<Tracking event="thirdQuartile"><![CDATA[https://track.example.com/third-quartile]]></Tracking>
+<Tracking event="complete"><![CDATA[https://track.example.com/complete]]></Tracking>
+</TrackingEvents>
+
+<NonLinear width="1400" height="400" scalable="true" maintainAspectRatio="true">
+<Duration>00:00:05</Duration>
+<StaticResource id="iscene" creativeType="image/png">
+<![CDATA[https://cdn.example.com/creative/billboard/ISCENE-23918.png]]>
+</StaticResource>
+</NonLinear>
+</NonLinearAds>
+</Creative>
+</Creatives>
+</InLine>
+</Ad>
+</VAST>

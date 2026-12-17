@@ -1,0 +1,31 @@
+{
+  "id": "overlay001",
+  "seatbid": [
+    {
+      "seat": "seat-dsp-alpha",
+      "bid": [
+        {
+          "id": "bid-cine-001",
+          "impid": "imp-1",
+          "price": 22.5,
+          "adm": "<VAST xmlns=\"http://www.iab.com/VAST\" version=\"4.4\">\n <Ad id=\"ad_overlay_001\">\n   <InLine>\n     <AdSystem version=\"1.0\">ExampleAdServer</AdSystem>\n     <Extensions>\n       <Extension type=\"plcmt\" ext=\"adcom\">\n         <plcmt>7</plcmt>\n       </Extension>\n       <Extension type=\"pos\" ext=\"adcom\">\n         <pos>14</pos>\n       </Extension>\n       <Extension type=\"playbackmethod\" ext=\"adcom\">\n         <playbackmethod>2</playbackmethod>\n       </Extension>\n       <Extension type=\"attr\" ext=\"adcom\">\n         <attr>23</attr>\n       </Extension>\n     </Extensions>\n     <Impression id=\"imp_main\">\n       <![CDATA[https://track.example.com/imp?id=overlay001]]>\n     </Impression>\n     <AdServingId>example-overlay-video-001</AdServingId>\n     <AdTitle><![CDATA[Overlay Video Ad]]></AdTitle>\n     <Creatives>\n       <Creative id=\"cr_overlay_001\" adId=\"AD-ID-OVL-001\">\n         <UniversalAdId idRegistry=\"ad-id.org\">CNPA0484020H</UniversalAdId>\n         <NonLinearAds>\n            <NonLinear id=\"nl_overlay_001\"\n                      width=\"1920\" height=\"324\"\n                      scalable=\"true\"\n                      maintainAspectRatio=\"true\">\n             <Duration>00:00:10</Duration>\n             <MediaFiles>\n               <MediaFile delivery=\"progressive\"\n                          type=\"video/webm\"\n                          width=\"1920\" height=\"324\"\n                          codec=\"VP9\"\n                          bitrate=\"4000\">\n           <![CDATA[https://cdn.example.com/ads/overlay/brand_overlay_1920x324.webm]]>\n               </MediaFile>\n             </MediaFiles>\n             <NonLinearClickThrough>\n               <![CDATA[https://advertiser.example.com/landing?ad=overlay001]]>\n             </NonLinearClickThrough>\n             <NonLinearClickTracking id=\"click_nl_001\">\n               <![CDATA[https://track.example.com/click?id=overlay001]]>\n             </NonLinearClickTracking>\n           </NonLinear>\n           <TrackingEvents>\n             <Tracking event=\"creativeView\">\n               <![CDATA[https://track.example.com/creativeView?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"start\">\n               <![CDATA[https://track.example.com/start?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"firstQuartile\">\n               <![CDATA[https://track.example.com/firstQ?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"midpoint\">\n               <![CDATA[https://track.example.com/midpoint?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"thirdQuartile\">\n               <![CDATA[https://track.example.com/thirdQ?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"complete\">\n               <![CDATA[https://track.example.com/complete?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"close\">\n               <![CDATA[https://track.example.com/close?id=overlay001]]>\n             </Tracking>\n             <Tracking event=\"overlayViewDuration\">\n<![CDATA[https://track.example.com/overlayViewDuration?id=overlay001]]>\n             </Tracking>\n           </TrackingEvents>\n         </NonLinearAds>\n       </Creative>\n     </Creatives>\n   </InLine>\n </Ad>\n</VAST>",
+          "adid": "ad-brand-x-cine",
+          "adomain": [
+            "brand-x.example"
+          ],
+          "w": 1920,
+          "h": 324,
+          "mtype": 2,
+          "dur": 10,
+          "burl": "https://dsp.example.com/billing?imp=${AUCTION_IMP_ID}&price=${AUCTION_PRICE}",
+          "lurl": "https://dsp.example.com/loss?imp=${AUCTION_IMP_ID}&reason=${AUCTION_LOSS}",
+          "attr": [
+            23
+          ],
+          "crid": "creative-overlay-video"
+        }
+      ]
+    }
+  ],
+  "cur": "USD"
+}

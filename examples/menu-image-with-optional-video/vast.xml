@@ -1,0 +1,27 @@
+<VAST xmlns="http://www.iab.com/VAST" version="4.4">
+  <Ad id="12345">
+    <InLine>
+      <AdSystem>Example DSP</AdSystem>
+      <Impression><![CDATA[https://dsp.example.com/vast-impression?id=ghi789]]></Impression>
+      <AdServingId>example-menu-mixed-001</AdServingId>
+      <AdTitle>CTV Video Ad</AdTitle>
+      <Creatives>
+        <Creative>
+          <UniversalAdId idRegistry="example.com">menu-image-with-optional-video-001</UniversalAdId>
+          <Linear>
+            <Duration>00:00:15</Duration>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1920" height="1080" bitrate="5000">
+                <![CDATA[https://cdn.example.com/videos/ctv-ad-1080p.mp4]]>
+              </MediaFile>
+            </MediaFiles>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://advertiser.example.com/landing]]></ClickThrough>
+              <ClickTracking><![CDATA[https://dsp.example.com/vast-click?id=ghi789]]></ClickTracking>
+            </VideoClicks>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

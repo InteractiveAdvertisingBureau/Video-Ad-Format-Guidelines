@@ -1,0 +1,64 @@
+{
+  "id": "f7b2d914-8c3a-4e61-b0f5-6a9d1c8e2b47",
+  "imp": [
+    {
+      "id": "1",
+      "native": {
+        "request": "{\"ver\":\"1.2\",\"context\":1,\"contextsubtype\":10,\"plcmttype\":3,\"assets\":[{\"id\":1,\"required\":1,\"img\":{\"type\":3,\"w\":1920,\"h\":360,\"mimes\":[\"image/jpeg\",\"image/png\"]}},{\"id\":2,\"required\":0,\"video\":{\"mimes\":[\"video/mp4\"],\"minduration\":5,\"maxduration\":30,\"protocols\":[13],\"w\":1920,\"h\":1080,\"linearity\":1,\"skip\":0}}],\"eventtrackers\":[{\"event\":1,\"methods\":[1,2]},{\"event\":2,\"methods\":[1]}]}",
+        "ver": "1.2"
+      },
+      "instl": 0,
+      "tagid": "native-mixed-ad-unit-1",
+      "bidfloor": 5,
+      "bidfloorcur": "USD",
+      "secure": 1,
+      "exp": 9000
+    }
+  ],
+  "app": {
+    "id": "159384962",
+    "name": "Example CTV App",
+    "bundle": "com.example.ctvapp",
+    "storeurl": "https://example.com/app",
+    "cat": [
+      "IAB1"
+    ],
+    "publisher": {
+      "id": "82524850",
+      "name": "Example Publisher"
+    }
+  },
+  "device": {
+    "ua": "Mozilla/5.0 (Linux; SMART-TV 1.0) AppleWebKit/537.36 (KHTML, like Gecko) SMART-TV/4.0 TV Safari/537.36",
+    "geo": {
+      "country": "USA",
+      "region": "NY",
+      "city": "New York"
+    },
+    "ip": "192.168.1.1",
+    "devicetype": 3,
+    "make": "Example TV",
+    "model": "Smart TV",
+    "os": "Example TV OS",
+    "osv": "6.5",
+    "w": 1920,
+    "h": 1080,
+    "ifa": "2d255aff-4389-418e-8f7b-3ff06d7e8901",
+    "connectiontype": 1
+  },
+  "user": {
+    "id": "user-12345"
+  },
+  "at": 2,
+  "tmax": 250,
+  "cur": [
+    "USD"
+  ],
+  "bcat": [
+    "IAB25",
+    "IAB26"
+  ],
+  "badv": [
+    "competitor.com"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "br-pause-001",
+  "seatbid": [
+    {
+      "seat": "seat-dsp-alpha",
+      "bid": [
+        {
+          "id": "bid-cine-001",
+          "impid": "imp-1",
+          "price": 22.5,
+          "adm": "<VAST xmlns=\"http://www.iab.com/VAST\" version=\"4.4\">\n  <Ad id=\"pause-cine-003\">\n    <InLine>\n      <AdSystem version=\"1.0\">ExampleAdServer</AdSystem>\n      <Extensions>\n\n\t\t<Extension type=\"pos\" ext=\"adcom\">\n\t\t  <pos>7</pos>\n\t\t</Extension>\n\n\t\t<Extension type=\"attr\" ext=\"adcom\">\n\t\t  <attr>22</attr>\n\t\t</Extension>\n      </Extensions>\n      <Impression><![CDATA[https://track.example.com/imp?id=003]]></Impression>\n      <AdServingId>example-pause-001</AdServingId>\n      <AdTitle>Brand Z Pause Ad - Cinemagraph</AdTitle>\n      <Creatives>\n        <Creative id=\"creative-cine-003\" adId=\"AD-ID-003\">\n          <UniversalAdId idRegistry=\"ad-id.org\">CNPA0484002H</UniversalAdId>\n\n          <NonLinearAds>\n            <NonLinear width=\"1920\" height=\"1080\"\n                scalable=\"true\" maintainAspectRatio=\"true\"\n>\n\n              <MediaFiles>\n                <MediaFile delivery=\"progressive\" type=\"video/mp4\"\n                    width=\"1920\" height=\"1080\" codec=\"H.264\"\n                    bitrate=\"8000\">\n                  <![CDATA[https://cdn.example.com/pause/brand_z_cine_1080p.mp4]]>\n                </MediaFile>\n                <MediaFile delivery=\"progressive\" type=\"video/mp4\"\n                    width=\"1280\" height=\"720\" codec=\"H.264\"\n                    bitrate=\"4000\">\n                  <![CDATA[https://cdn.example.com/pause/brand_z_cine_720p.mp4]]>\n                </MediaFile>\n              </MediaFiles>\n              <Duration>00:00:30</Duration>\n              <NonLinearClickThrough>\n                <![CDATA[https://brand-z.example.com/landing]]>\n              </NonLinearClickThrough>\n            </NonLinear>\n            <TrackingEvents>\n              <Tracking event=\"creativeView\">\n                <![CDATA[https://track.example.com/creativeView?id=003]]>\n              </Tracking>\n              <Tracking event=\"start\">\n                <![CDATA[https://track.example.com/start?id=003]]>\n              </Tracking>\n              <Tracking event=\"firstQuartile\">\n                <![CDATA[https://track.example.com/firstQ?id=003]]>\n              </Tracking>\n              <Tracking event=\"midpoint\">\n                <![CDATA[https://track.example.com/midpoint?id=003]]>\n              </Tracking>\n              <Tracking event=\"thirdQuartile\">\n                <![CDATA[https://track.example.com/thirdQ?id=003]]>\n              </Tracking>\n              <Tracking event=\"complete\">\n                <![CDATA[https://track.example.com/complete?id=003]]>\n              </Tracking>\n              <Tracking event=\"close\">\n                <![CDATA[https://track.example.com/close?id=003]]>\n              </Tracking>\n            </TrackingEvents>\n          </NonLinearAds>\n        </Creative>\n      </Creatives>\n    </InLine>\n  </Ad>\n</VAST>",
+          "adid": "ad-brand-x-cine",
+          "adomain": [
+            "brand-x.example"
+          ],
+          "crid": "cr-cinemagraph-001",
+          "w": 1920,
+          "h": 1080,
+          "mtype": 2,
+          "attr": [
+            19,
+            22
+          ],
+          "dur": 30,
+          "burl": "https://dsp.example.com/billing?imp=${AUCTION_IMP_ID}&price=${AUCTION_PRICE}",
+          "lurl": "https://dsp.example.com/loss?imp=${AUCTION_IMP_ID}&reason=${AUCTION_LOSS}"
+        }
+      ]
+    }
+  ],
+  "cur": "USD"
+}

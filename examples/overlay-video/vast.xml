@@ -1,0 +1,80 @@
+<VAST xmlns="http://www.iab.com/VAST" version="4.4">
+ <Ad id="ad_overlay_001">
+   <InLine>
+     <AdSystem version="1.0">ExampleAdServer</AdSystem>
+     <Extensions>
+       <Extension type="plcmt" ext="adcom">
+         <plcmt>7</plcmt>
+       </Extension>
+       <Extension type="pos" ext="adcom">
+         <pos>14</pos>
+       </Extension>
+       <Extension type="playbackmethod" ext="adcom">
+         <playbackmethod>2</playbackmethod>
+       </Extension>
+       <Extension type="attr" ext="adcom">
+         <attr>23</attr>
+       </Extension>
+     </Extensions>
+     <Impression id="imp_main">
+       <![CDATA[https://track.example.com/imp?id=overlay001]]>
+     </Impression>
+     <AdServingId>example-overlay-video-001</AdServingId>
+     <AdTitle><![CDATA[Overlay Video Ad]]></AdTitle>
+     <Creatives>
+       <Creative id="cr_overlay_001" adId="AD-ID-OVL-001">
+         <UniversalAdId idRegistry="ad-id.org">CNPA0484020H</UniversalAdId>
+         <NonLinearAds>
+            <NonLinear id="nl_overlay_001"
+                      width="1920" height="324"
+                      scalable="true"
+                      maintainAspectRatio="true">
+             <Duration>00:00:10</Duration>
+             <MediaFiles>
+               <MediaFile delivery="progressive"
+                          type="video/webm"
+                          width="1920" height="324"
+                          codec="VP9"
+                          bitrate="4000">
+           <![CDATA[https://cdn.example.com/ads/overlay/brand_overlay_1920x324.webm]]>
+               </MediaFile>
+             </MediaFiles>
+             <NonLinearClickThrough>
+               <![CDATA[https://advertiser.example.com/landing?ad=overlay001]]>
+             </NonLinearClickThrough>
+             <NonLinearClickTracking id="click_nl_001">
+               <![CDATA[https://track.example.com/click?id=overlay001]]>
+             </NonLinearClickTracking>
+           </NonLinear>
+           <TrackingEvents>
+             <Tracking event="creativeView">
+               <![CDATA[https://track.example.com/creativeView?id=overlay001]]>
+             </Tracking>
+             <Tracking event="start">
+               <![CDATA[https://track.example.com/start?id=overlay001]]>
+             </Tracking>
+             <Tracking event="firstQuartile">
+               <![CDATA[https://track.example.com/firstQ?id=overlay001]]>
+             </Tracking>
+             <Tracking event="midpoint">
+               <![CDATA[https://track.example.com/midpoint?id=overlay001]]>
+             </Tracking>
+             <Tracking event="thirdQuartile">
+               <![CDATA[https://track.example.com/thirdQ?id=overlay001]]>
+             </Tracking>
+             <Tracking event="complete">
+               <![CDATA[https://track.example.com/complete?id=overlay001]]>
+             </Tracking>
+             <Tracking event="close">
+               <![CDATA[https://track.example.com/close?id=overlay001]]>
+             </Tracking>
+             <Tracking event="overlayViewDuration">
+<![CDATA[https://track.example.com/overlayViewDuration?id=overlay001]]>
+             </Tracking>
+           </TrackingEvents>
+         </NonLinearAds>
+       </Creative>
+     </Creatives>
+   </InLine>
+ </Ad>
+</VAST>

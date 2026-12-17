@@ -1,5 +1,8 @@
 # Ad Format Guidelines for Digital Video & CTV
 
+- [Video Ad Format Guidelines](v2.0.md)
+- [Signaling Implementation Guidelines and examples](Signaling-Implementation-Guidelines.md)
+- [Release notes](Video_Ad_Format_Guidelines_release_notes.md)
 
 ## Introduction 
 With the surge of growth in Connected Television (CTV) new formats have surfaced specific to the channel. In 2024, Tech Lab launched <a href=

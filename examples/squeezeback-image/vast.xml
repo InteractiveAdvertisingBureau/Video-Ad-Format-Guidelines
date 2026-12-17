@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST xmlns="http://www.iab.com/VAST" version="4.4">
+    <Ad id="123456">
+        <InLine>
+            <AdSystem>ADSERVER</AdSystem>
+            <Error><![CDATA[https://track.example.com/error?code=[ERRORCODE]&ad=squeezeback]]></Error>
+        <Extensions>
+        <Extension type="plcmt" ext="adcom">
+          <plcmt>8</plcmt>
+        </Extension>
+        <Extension type="pos" ext="adcom">
+          <pos>16</pos>
+        </Extension>
+        <Extension type="playbackmethod" ext="adcom">
+          <playbackmethod>2</playbackmethod>
+        </Extension>
+        </Extensions>
+            <Impression id="Imp"><![CDATA[https://track.example.com/impression]]></Impression>
+            <AdServingId>example-squeezeback-001</AdServingId>
+            <AdTitle><![CDATA[123456]]></AdTitle>
+            <Creatives>
+                <Creative id="1">
+                      <UniversalAdId idRegistry="your.registry">98765</UniversalAdId>
+                <NonLinearAds>
+                        <TrackingEvents>
+                            <Tracking event="start"><![CDATA[https://track.example.com/start]]></Tracking>
+                            <Tracking event="firstQuartile"><![CDATA[https://track.example.com/first-quartile]]></Tracking>
+                            <Tracking event="midpoint"><![CDATA[https://track.example.com/midpoint]]></Tracking>
+                            <Tracking event="thirdQuartile"><![CDATA[https://track.example.com/third-quartile]]></Tracking>
+                            <Tracking event="complete"><![CDATA[https://track.example.com/complete]]></Tracking>
+                        </TrackingEvents>
+                        <NonLinear width="1920" height="1080" scalable="true" maintainAspectRatio="true">
+                                 <Duration>00:00:10</Duration>
+<StaticResource id="atv" creativeType="image/png">
+<![CDATA[https://cdn.example.com/creative/Lbanner/123456.png]]>
+</StaticResource>
+<NonLinearClickThrough>
+<![CDATA[https://advertiser.example.com/click?ad=123456]]>
+</NonLinearClickThrough>
+                </NonLinear>
+                 </NonLinearAds>
+                </Creative>
+            </Creatives>
+        </InLine>
+    </Ad>
+</VAST>

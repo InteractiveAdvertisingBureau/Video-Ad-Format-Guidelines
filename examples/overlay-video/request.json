@@ -1,0 +1,63 @@
+{
+  "id": "overlay001",
+  "at": 1,
+  "imp": [
+    {
+      "id": "imp-1",
+      "video": {
+        "linearity": 2,
+        "plcmt": 7,
+        "pos": 14,
+        "playbackmethod": [
+          2
+        ],
+        "mimes": [
+          "video/webm"
+        ],
+        "skip": 0,
+        "w": 1920,
+        "h": 324,
+        "minduration": 10,
+        "maxduration": 10
+      },
+      "bidfloor": 15,
+      "bidfloorcur": "USD",
+      "secure": 1,
+      "exp": 300
+    }
+  ],
+  "app": {
+    "bundle": "com.zyx.streamingapp",
+    "name": "ZYX",
+    "publisher": {
+      "id": "pub-zyxu-001",
+      "name": "ZYXUniversal"
+    },
+    "content": {
+      "id": "content-12345",
+      "title": "NFL Sunday Night Football",
+      "livestream": 1,
+      "cat": [
+        "IAB17-12"
+      ],
+      "genres": [
+        605
+      ],
+      "gtax": 1
+    }
+  },
+  "device": {
+    "ua": "Mozilla/5.0 (SMART-TV; LG; webOS/6.0)",
+    "devicetype": 3,
+    "ifa": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "lmt": 0,
+    "w": 1920,
+    "h": 1080
+  },
+  "user": {},
+  "regs": {
+    "ext": {
+      "us_privacy": "1YNN"
+    }
+  }
+}

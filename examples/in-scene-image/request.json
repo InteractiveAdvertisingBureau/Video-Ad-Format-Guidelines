@@ -1,0 +1,41 @@
+{
+  "id": "req-iscene-001",
+  "imp": [
+    {
+      "id": "1",
+      "bidfloor": 9.5,
+      "video": {
+        "plcmt": 9,
+        "linearity": 2,
+        "w": 1400,
+        "h": 400,
+        "mimes": [
+          "image/png"
+        ],
+        "playbackmethod": [
+          2
+        ],
+        "maxduration": 5,
+        "minduration": 5
+      }
+    }
+  ],
+  "app": {
+    "id": "example.ctv.app",
+    "name": "Publisher CTV App",
+    "publisher": {
+      "id": "pub-123",
+      "name": "Publisher"
+    },
+    "content": {
+      "id": "ep-456",
+      "title": "Drama Episode",
+      "series": "Drama Series",
+      "season": "2",
+      "episode": 5,
+      "cat": [
+        "IAB1-6"
+      ]
+    }
+  }
+}

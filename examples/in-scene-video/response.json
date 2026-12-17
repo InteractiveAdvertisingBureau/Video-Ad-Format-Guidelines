@@ -1,0 +1,18 @@
+{
+  "id": "req-iscene-001",
+  "seatbid": [
+    {
+      "bid": [
+        {
+          "impid": "1",
+          "price": 12.1,
+          "adm": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<VAST xmlns=\"http://www.iab.com/VAST\" version=\"4.4\">\n<Ad id=\"ISCENE-23918\">\n<InLine>\n<AdSystem>ADSERVER</AdSystem>\n<Error><![CDATA[https://track.example.com/error?code=[ERRORCODE]&ad=in-scene-video]]></Error>\n<Impression id=\"Imp\"><![CDATA[https://track.example.com/impression]]></Impression>\n<AdServingId>example-in-scene-video-001</AdServingId>\n<AdTitle><![CDATA[ISCENE-23918]]></AdTitle>\n<Creatives>\n<Creative id=\"1\">\n<UniversalAdId idRegistry=\"your.registry\">982765</UniversalAdId>\n<NonLinearAds>\n<TrackingEvents>\n<Tracking event=\"start\"><![CDATA[https://track.example.com/start]]></Tracking>\n<Tracking event=\"firstQuartile\"><![CDATA[https://track.example.com/first-quartile]]></Tracking>\n<Tracking event=\"midpoint\"><![CDATA[https://track.example.com/midpoint]]></Tracking>\n<Tracking event=\"thirdQuartile\"><![CDATA[https://track.example.com/third-quartile]]></Tracking>\n<Tracking event=\"complete\"><![CDATA[https://track.example.com/complete]]></Tracking>\n</TrackingEvents>\n<NonLinear width=\"1400\" height=\"400\" scalable=\"true\" maintainAspectRatio=\"true\">\n<Duration>00:00:05</Duration>\n<MediaFiles>\n<MediaFile delivery=\"progressive\" type=\"video/mp4\" width=\"1400\" height=\"400\" bitrate=\"6000\">\n<![CDATA[https://cdn.example.com/creatives/iscene_video_asset.mp4]]>\n</MediaFile>\n</MediaFiles>\n</NonLinear>\n</NonLinearAds>\n</Creative>\n</Creatives>\n</InLine>\n</Ad>\n</VAST>",
+          "mtype": 2,
+          "id": "bid-in-scene-video",
+          "dur": 5,
+          "crid": "creative-in-scene-video"
+        }
+      ]
+    }
+  ]
+}
