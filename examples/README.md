@@ -1,6 +1,6 @@
 # CTV Ad Portfolio examples
 
-The [Signaling Implementation Guidelines](../Signaling-Implementation-Guidelines.md#examples) link to complete OpenRTB exchanges. Each directory contains a request, a response, and a readable `vast.xml` file where the response carries VAST. These fixtures use illustrative URLs. Use your own creative and tracking endpoints for playback testing.
+The [Signaling Implementation Guidelines](../VAFG_CTV_Ad_Portfolio_Signaling_Implement_Guide.md#examples) link to complete OpenRTB exchanges. Each directory contains a request, a response, and a readable `vast.xml` file where the response carries VAST. These fixtures use illustrative URLs. Use your own creative and tracking endpoints for playback testing.
 
 ## Decode the Menu request and response
 

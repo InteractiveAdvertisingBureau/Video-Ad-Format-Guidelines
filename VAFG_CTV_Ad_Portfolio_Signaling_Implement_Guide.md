@@ -45,7 +45,7 @@ For complete request/response examples covering video-only, image-only, and mixe
 
 ### Format-to-Signal Reference Table 
 
-The following table summarizes the AdCOM enumeration values used to signal each new CTV ad format as defined in the <a href="https://github.com/InteractiveAdvertisingBureau/Ad-Format-Guidelines-for-Digital-Video-CTV/blob/main/v2.0.md">CTV Ad Format Guidelines</a>. Where multiple values are listed, any one applies; the choice depends on the specific on-screen treatment.
+The following table summarizes the AdCOM enumeration values used to signal each new CTV ad format as defined in the <a href="VAFG_Digital_Video_CTV_v2.0.md">CTV Ad Format Guidelines</a>. Where multiple values are listed, any one applies; the choice depends on the specific on-screen treatment.
 
 | Format | Request object | Format signal | Position signal | Playback signal | Expected response pattern |
 |---|---|---|---|---|---|
